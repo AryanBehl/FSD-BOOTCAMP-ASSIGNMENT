@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+    padding:40px;
+}
+
+.features{
+    text-align:center;
+}
+
+.features h2{
+    color:#ff5c3d;
+    margin-bottom:30px;
+    font-size:24px;
+}
+
+.feature-container{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin-bottom:60px;
+}
+
+.feature{
+    width:150px;
+}
+
+.icon{
+    width:70px;
+    height:70px;
+    background:#111;
+    border-radius:50%;
+    color:#00aaff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:auto;
+    font-size:25px;
+}
+
+.feature h4{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.feature p{
+    font-size:12px;
+    color:gray;
+    margin-top:5px;
+}
+
+.section-title{
+    text-align:center;
+    color:#ff5c3d;
+    margin-bottom:30px;
+}
+
+.guest-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-bottom:60px;
+}
+
+.card{
+    width:220px;
+    background:#fff;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+    padding:20px;
+}
+
+.card img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.card h4{
+    margin:15px 0;
+}
+
+.card p{
+    font-size:12px;
+    color:gray;
+    margin-bottom:15px;
+}
+
+.card button{
+    background:#d96c6c;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    cursor:pointer;
+}
+
+.music-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.music-card{
+    width:180px;
+}
+
+.music-card img{
+    width:100%;
+    height:130px;
+    object-fit:cover;
+}
+
+.music-card h4{
+    margin-top:10px;
+    font-size:14px;
+}
+
+.music-card p{
+    color:gray;
+    font-size:12px;
+}
